@@ -9,7 +9,7 @@
 
 <div class="admin-only">
 
-등록 이미지: **41개**
+등록 이미지: **49개**
 
 - 정리일: 2026-10-14
 - 전시물 사진·패널 이미지와 첨부되지 않은 보관 파일은 제외합니다. 같은 파일은 한 행으로 정리했습니다.
@@ -64,3 +64,11 @@
 | <img src="docs/image/theory/fullerenes_structure.png" alt="다양한 풀러렌의 구조" width="180" loading="lazy"> | 다양한 풀러렌의 구조<!-- image-path: docs/image/theory/fullerenes_structure.png --> | 한국물리학회 | [원본링크](https://terms.naver.com/%EB%AC%BC%EB%A6%AC/%ED%92%80%EB%9F%AC%EB%A0%8C-0IlgpKmzWsuXTmCKsR3dmi) | 별도 허락 필요 |  | 2026-10-14 |  |
 | <img src="docs/image/theory/CNT-single.png" alt="단일벽 나노튜브" width="180" loading="lazy"> | 단일벽 나노튜브<!-- image-path: docs/image/theory/CNT-single.png --> | 위키백과(Gmdm) | [원본 링크](https://commons.wikimedia.org/wiki/File:Contub_v1_0_08_2.png) | CC BY-SA(출처표기, 동일조건 변경 허락) |  | 2026-10-16 |  |
 | <img src="docs/image/theory/CNT-Multi-walled.png" alt="다중벽 나노튜브" width="180" loading="lazy"> | 다중벽 나노튜브<!-- image-path: docs/image/theory/CNT-Multi-walled.png --> | 위키백과(Eric Wieser) | [원본 링크](https://commons.wikimedia.org/wiki/File:Multi-walled_Carbon_Nanotube.png) | CC BY-SA(출처표기, 동일조건 변경 허락) |  | 2026-10-16 |  |
+| <img src="docs/image/theory/bacterial_structure.png" alt="세균의 구조(한글 주석 추가)" width="180" loading="lazy"> | 세균의 구조(한글 주석 추가)<!-- image-path: docs/image/theory/bacterial_structure.png --> | 위키백과(https://openstax.org/) | [원본 링크](https://commons.wikimedia.org/wiki/File:Bacterial_cell_structure_ku.png) | CC BY-SA(출처표기, 동일조건 변경 허락) |  | 2026-10-28 | 해당 원본에 일러스트로 한글 주석 얹음 |
+| <img src="docs/image/theory/gram staining.png" alt="그람염색 결과" width="180" loading="lazy"> | 그람염색 결과<!-- image-path: docs/image/theory/gram staining.png --> | 위키백과(Y tambe) | [원본 링크](https://commons.wikimedia.org/wiki/File:Gram_stain_01.jpg) | CC BY-SA(출처표기, 동일조건 변경 허락) | GNU Free Documentation License에 의한 무료 제공 이미지 | 2026-11-03 |  |
+| <img src="docs/image/theory/gram positive.png" alt="그람 양성균의 세포벽" width="180" loading="lazy"> | 그람 양성균의 세포벽<!-- image-path: docs/image/theory/gram positive.png --> | 위키백과(Graevemoore) | [원본 링크](https://commons.wikimedia.org/wiki/File:Gram-Cell-wall.svg) | CC BY-SA(출처표기, 동일조건 변경 허락) |  | 2026-11-03 | 해당 원본에 일러스트로 한글 주석 얹음 |
+| <img src="docs/image/theory/gram negative.png" alt="그람 음성균의 세포벽" width="180" loading="lazy"> | 그람 음성균의 세포벽<!-- image-path: docs/image/theory/gram negative.png --> | 위키백과(Graevemoore) | [원본 링크](https://commons.wikimedia.org/wiki/File:Gram-Cell-wall.svg) | CC BY-SA(출처표기, 동일조건 변경 허락) |  | 2026-11-03 | 해당 원본에 일러스트로 한글 주석 얹음 |
+| <img src="docs/image/theory/primary color-RGB.png" alt="빛의 삼원색" width="180" loading="lazy"> | 빛의 삼원색<!-- image-path: docs/image/theory/primary color-RGB.png --> | 위키백과(Quark67) | [원본 링크](https://commons.wikimedia.org/wiki/File:Synthese%2B.svg) | CC BY-SA(출처표기, 동일조건 변경 허락) |  | 2026-12-08 |  |
+| <img src="docs/image/theory/Newton's colour circle.png" alt="뉴턴의 색상환" width="180" loading="lazy"> | 뉴턴의 색상환<!-- image-path: docs/image/theory/Newton's colour circle.png --> | 위키백과(Isaac Newton) | [원본 링크](https://en.wikipedia.org/wiki/File:Newton's_colour_circle.png) | 공개저작물 | 저작자 사후 70년 이상 경과에 따른 저작권 만료 | 2026-12-08 |  |
+| <img src="docs/image/theory/Johannes Itten's color circle.png" alt="요하네스 이텐의 색상환" width="180" loading="lazy"> | 요하네스 이텐의 색상환<!-- image-path: docs/image/theory/Johannes Itten's color circle.png --> | 위키백과(MalteAhrens) | [원본 링크](https://en.wikipedia.org/wiki/File:Farbkreis_Itten_1961.svg) | 공개저작물 | 저작자가 공개저작물로 제공 | 2026-12-08 | 요하네스 이텐의 색상환 방식대로 벡터이미지를 제작한 것 |
+| <img src="docs/image/theory/RGB_color circle.png" alt="현대 사용하는 색상환의 예" width="180" loading="lazy"> | 현대 사용하는 색상환의 예<!-- image-path: docs/image/theory/RGB_color circle.png --> | 위키백과(8-leaf clover) | [원본 링크](https://en.wikipedia.org/wiki/File:Linear_RGB_color_wheel.png) | 공개저작물 | 저작자가 공개저작물로 제공 | 2026-12-08 |  |

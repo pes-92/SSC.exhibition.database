@@ -38,7 +38,8 @@
       if (!headers.length) continue;
       const field = name => cells[headers.indexOf(name)] || '';
       const nameCell = field('그림명') || field('그림명·파일');
-      const previewPath = field('미리보기').match(/<img\b[^>]*\bsrc=["']([^"']+)["']/i);
+      const previewMatch = field('미리보기').match(/<img\b[^>]*\bsrc\s*=\s*(["'])(.*?)\1/i);
+      const previewPath = previewMatch ? [previewMatch[0], previewMatch[2]] : null;
       const path = previewPath || nameCell.match(/<!--\s*image-path:\s*(.*?)\s*-->/) || nameCell.match(/<code>(.*?)<\/code>/);
       if (!path) continue;
       const sourceLink = field('원본 링크').match(/\]\(([^\s]+)\)/);

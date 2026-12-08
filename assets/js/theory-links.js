@@ -281,15 +281,7 @@
         "path": "/docs/theory/microorganisms"
     },
     {
-        "title": "미세먼지 입자의 구성요소",
-        "path": "/docs/theory/components_of_particulate_matter"
-    },
-    {
-        "title": "미세먼지가 건강에 미치는 영향",
-        "path": "/docs/theory/health_effects_of_particulate_matter"
-    },
-    {
-        "title": "미세먼지와 초미세먼지",
+        "title": "미세먼지",
         "path": "/docs/theory/particulate_and_ultrafine_dust"
     },
     {
@@ -413,10 +405,6 @@
         "path": "/docs/theory/bacteria"
     },
     {
-        "title": "세포 종류에 따른 생물의 구분",
-        "path": "/docs/theory/classification_of_life_by_cell_type"
-    },
-    {
         "title": "소리의 3요소",
         "path": "/docs/theory/three_elements_of_sound"
     },
@@ -461,10 +449,6 @@
         "path": "/docs/theory/energy"
     },
     {
-        "title": "에너지원",
-        "path": "/docs/theory/energy_sources"
-    },
-    {
         "title": "에라토스테네스의 지구 크기 측정",
         "path": "/docs/theory/eratosthenes_earth_size_measurement"
     },
@@ -487,10 +471,6 @@
     {
         "title": "오목거울",
         "path": "/docs/theory/concave_mirror"
-    },
-    {
-        "title": "오목거울의 상 작도",
-        "path": "/docs/theory/concave_mirror_image_construction"
     },
     {
         "title": "오비탈",
@@ -733,8 +713,8 @@
         "path": "/docs/theory/formation_of_typhoons"
     },
     {
-        "title": "태풍의 분류",
-        "path": "/docs/theory/classification_of_typhoons"
+        "title": "태풍",
+        "path": "/docs/theory/typhoons"
     },
     {
         "title": "태풍의 영향",
